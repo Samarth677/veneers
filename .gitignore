@@ -1,32 +1,20 @@
-﻿# Flutter / Dart
-.dart_tool/
+﻿.dart_tool/
+.buildlog/
 .packages
 .pub-cache/
 build/
 ios/Flutter/.last_build_id
 .flutter-plugins
 .flutter-plugins-dependencies
-.melos_tool/
-
-# Android
 **/local.properties
 **/*.keystore
 **/*.jks
-
-# iOS
 ios/Pods/
 ios/.symlinks/
-ios/Flutter/Flutter.framework
-ios/Flutter/Flutter.podspec
-ios/Flutter/App.framework
 Generated.xcconfig
-
-# Misc
-*.iml
-*.log
 .idea/
 .vscode/
+*.iml
 .DS_Store
-
-# Env
+*.log
 .env
