@@ -1,0 +1,42 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3E5F5" />
+      <stop offset="100%" stop-color="#E3F2FD" />
+    </linearGradient>
+    <linearGradient id="halo" x1="0%" y1="15%" x2="0%" y2="85%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="tooth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F7FAFF" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="240" fill="url(#bg)"/>
+  <circle cx="512" cy="492" r="300" fill="url(#halo)" />
+  <path
+    d="M512 180
+       C610 160 685 220 720 330
+       C750 420 708 550 662 650
+       C642 694 628 780 590 820
+       C566 844 544 832 512 792
+       C480 832 458 844 434 820
+       C396 780 382 694 362 650
+       C316 550 274 420 304 330
+       C339 220 414 160 512 180Z"
+    fill="url(#tooth)"
+    stroke="#D8E0FF"
+    stroke-width="18"
+    stroke-linejoin="round"/>
+  <path d="M580 310 Q600 310 620 310"
+        stroke="#1E1E50" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="404" cy="310" r="30" fill="#1E1E50"/>
+  <path d="M420 520 Q512 640 604 520"
+        stroke="#EE6F8F" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <g fill="#FFFFFF" opacity="0.8">
+    <rect x="200" y="220" width="42" height="42" transform="rotate(45 221 241)" rx="10"/>
+    <rect x="760" y="260" width="46" height="46" transform="rotate(45 783 283)" rx="12"/>
+    <rect x="260" y="700" width="46" height="46" transform="rotate(45 283 723)" rx="12"/>
+  </g>
+</svg>

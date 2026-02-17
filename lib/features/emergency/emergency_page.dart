@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:veneers_app/core/widgets/gradient_button.dart';
 import 'package:veneers_app/data/services/triage_repo.dart';
 
 class EmergencyPage extends StatefulWidget {
@@ -57,7 +58,7 @@ class _EmergencyPageState extends State<EmergencyPage> {
     return Scaffold(
       appBar: AppBar(title: const Text('Dental Emergency')),
       body: Padding(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -80,11 +81,13 @@ class _EmergencyPageState extends State<EmergencyPage> {
             _chk('Comorbidities: heart disease / diabetes / immune issues',
                 comorbidity, (v) => setState(() => comorbidity = v ?? false)),
 
-            const SizedBox(height: 12),
-            ElevatedButton(
-              onPressed: _busy ? null : _triage,
-              child: Text(_busy ? 'Evaluating…' : 'Start Emergency Triage'),
-            ),
+        const SizedBox(height: 12),
+        AppGradientButton(
+          label: _busy ? 'Evaluating…' : 'Start Emergency Triage',
+          onPressed: _busy ? null : _triage,
+          icon: Icons.favorite_rounded,
+          isLoading: _busy,
+        ),
 
             const SizedBox(height: 12),
             if (_res != null)

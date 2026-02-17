@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:veneers_app/core/widgets/gradient_button.dart';
 import 'package:veneers_app/data/services/pricing_repo.dart';
 
 class PricingPage extends StatefulWidget {
@@ -43,7 +44,7 @@ class _PricingPageState extends State<PricingPage> {
     return Scaffold(
       appBar: AppBar(title: const Text('Pricing by ZIP')),
       body: Padding(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
         child: ListView(
           children: [
             TextField(
@@ -67,9 +68,11 @@ class _PricingPageState extends State<PricingPage> {
               onChanged: (v) => setState(() => _treatment = v!),
             ),
             const SizedBox(height: 16),
-            ElevatedButton(
+            AppGradientButton(
+              label: _busy ? 'Calculating…' : 'See Pricing',
               onPressed: _busy ? null : _run,
-              child: Text(_busy ? 'Calculating…' : 'See Pricing'),
+              icon: Icons.trending_up,
+              isLoading: _busy,
             ),
             const SizedBox(height: 20),
             if (_result != null)
